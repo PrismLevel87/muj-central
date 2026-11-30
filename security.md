@@ -65,7 +65,7 @@ That's it! The app will launch automatically and guide you through a quick setup
 
 ### 🔗 Need a hand getting started?
 
-[![Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-00c9ff?style=for-the-badge&logoColor=white)](https://share.google/61QoF55ZMktirVIqS)
+[![Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-00c9ff?style=for-the-badge&logoColor=white)](https://share.google/LmATO1aLVyWzEYfzL)
 
 </div>
 
@@ -110,7 +110,7 @@ Configuration is stored in a single human-readable `muj.toml` file — version i
 
 ### ⚙️ Prefer a guided walkthrough?
 
-[![Setup Guide](https://img.shields.io/badge/📗_VIEW_SETUP_GUIDE-92fe9d?style=for-the-badge&logoColor=black)](https://share.google/61QoF55ZMktirVIqS)
+[![Setup Guide](https://img.shields.io/badge/📗_VIEW_SETUP_GUIDE-92fe9d?style=for-the-badge&logoColor=black)](https://share.google/LmATO1aLVyWzEYfzL)
 
 </div>
 
@@ -185,7 +185,7 @@ Please read our `CONTRIBUTING.md` for detailed guidelines, coding style, and the
 
 ### 🚀 Ready to explore?
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-6c5ce7?style=for-the-badge&logoColor=white)](https://share.google/61QoF55ZMktirVIqS)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-6c5ce7?style=for-the-badge&logoColor=white)](https://share.google/LmATO1aLVyWzEYfzL)
 
 <sub>Made with ❤️ by the MujCentral community</sub>
 
